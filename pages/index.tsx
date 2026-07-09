@@ -135,15 +135,20 @@ export default function Home({ initialNotices }: HomeProps) {
                       : 'bg-white'
                   }`}
                 >
-                  {notice.image && (
-                    <div className="aspect-video w-full overflow-hidden rounded-t-lg">
+                  <div className="aspect-video w-full overflow-hidden rounded-t-lg bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center">
+                    {notice.image ? (
                       <img
                         src={notice.image}
                         alt={notice.title}
                         className="w-full h-full object-cover"
                       />
-                    </div>
-                  )}
+                    ) : (
+                      <div className="text-center">
+                        <Tag className="w-12 h-12 text-slate-400 mx-auto" />
+                        <p className="text-slate-500 text-sm mt-2">No image</p>
+                      </div>
+                    )}
+                  </div>
                   <CardHeader>
                     <div className="flex items-start justify-between gap-2">
                       <div className="flex-1 min-w-0">

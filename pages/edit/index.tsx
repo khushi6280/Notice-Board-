@@ -171,12 +171,12 @@ export default function NewNotice() {
                   id="image"
                   value={formData.image}
                   onChange={(e) => setFormData({ ...formData, image: e.target.value })}
-                  placeholder="https://example.com/image.jpg"
+                  placeholder="https://example.com/notice.jpg"
                   className="mt-2"
                   type="url"
                 />
                 <p className="text-sm text-slate-500 mt-1">
-                  Enter a URL for the notice image (optional)
+                  Enter a direct image URL (e.g., https://example.com/image.jpg)
                 </p>
               </div>
             </div>
